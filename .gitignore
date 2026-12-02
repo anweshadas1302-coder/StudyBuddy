@@ -4,3 +4,4 @@ __pycache__/
 notes/
 audio/
 tmp/
+chroma_db/
