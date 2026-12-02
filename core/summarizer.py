@@ -8,9 +8,10 @@ well-structured study notes in markdown with:
 4. Three questions to test understanding
 Do not invent facts that are not in the text."""
 
-def summarize(text: str, provider: str = "ollama", stream: bool = False):
+
+def summarize(text: str, provider: str = "ollama", stream: bool = False, model: str = None):
     messages = [
         {"role": "system", "content": SYSTEM_PROMPT},
         {"role": "user", "content": f"Create study notes from this text:\n\n{text}"},
     ]
-    return chat(provider, messages, stream=stream)
+    return chat(provider, messages, stream=stream, model=model)
