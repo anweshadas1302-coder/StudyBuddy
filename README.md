@@ -1,4 +1,4 @@
-﻿# StudyBuddy
+# StudyBuddy
 
 A personal AI learning assistant that turns articles and notes into study material.
 Built as a hands-on capstone for Ed Donner's LLM Engineering course.
@@ -11,7 +11,7 @@ Built as a hands-on capstone for Ed Donner's LLM Engineering course.
 
 ## Roadmap
 - [x] Phase 1: LLM client + URL summarizer
-- [ ] Phase 2: Gradio UI and tool calling
+- [x] Phase 2: Gradio UI and tool calling
 - [ ] Phase 3: RAG over saved notes
 - [ ] Phase 4: Dataset and fine-tuning
 - [ ] Phase 5: Multi-agent system
