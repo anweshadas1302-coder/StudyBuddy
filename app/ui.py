@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 
 import gradio as gr
 
@@ -8,6 +8,7 @@ from core.scraper import fetch_text
 from core.summarizer import summarize
 from core.tools import TOOLS, run_tool
 from core.tts import text_to_speech
+from app.rag_tab import build_rag_tab, safe_index
 
 CHAT_SYSTEM = (
     "You are StudyBuddy, a friendly study assistant. "
@@ -54,6 +55,7 @@ def do_summarize(url, file, text, model_choice, make_audio):
             yield out, None, "Writing notes..."
 
         path = save_note(out, title)
+        safe_index(path)
         audio = text_to_speech(out) if make_audio else None
         yield out, audio, f"Saved as {path.name}"
     except Exception as e:
@@ -163,6 +165,8 @@ with gr.Blocks(title="StudyBuddy") as demo:
                 ["Explain what a transformer is in 3 sentences"],
             ],
         )
+
+    build_rag_tab(model_dd)
 
     with gr.Tab("Notes & Quiz") as notes_tab:
         with gr.Row():
