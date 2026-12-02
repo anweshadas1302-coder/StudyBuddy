@@ -1,6 +1,7 @@
-﻿import json
+import json
 from core.llm import chat
-from core.notes import list_notes, read_note, search_notes
+from core.notes import list_notes, read_note
+from core.rag import smart_search
 
 TOOLS = [
     {
@@ -58,7 +59,7 @@ def run_tool(name: str, arguments, provider: str = "ollama", model: str = None) 
         return json.dumps(names) if names else "There are no saved notes yet."
 
     if name == "search_notes":
-        results = search_notes(args.get("query", ""))
+        results = smart_search(args.get("query", ""))
         return json.dumps(results) if results else "No matching notes found."
 
     if name == "get_quiz":
