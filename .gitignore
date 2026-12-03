@@ -5,3 +5,7 @@ notes/
 audio/
 tmp/
 chroma_db/
+state/
+digests/
+finetune/adapter/
+data/qa_raw.jsonl
