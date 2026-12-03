@@ -9,6 +9,8 @@ from core.summarizer import summarize
 from core.tools import TOOLS, run_tool
 from core.tts import text_to_speech
 from app.rag_tab import build_rag_tab, safe_index
+from app.agents_tab import build_agents_tab
+from app.code_tab import build_code_tab
 
 CHAT_SYSTEM = (
     "You are StudyBuddy, a friendly study assistant. "
@@ -165,6 +167,9 @@ with gr.Blocks(title="StudyBuddy") as demo:
                 ["Explain what a transformer is in 3 sentences"],
             ],
         )
+
+    build_agents_tab(model_dd)
+    build_code_tab()
 
     build_rag_tab(model_dd)
 
