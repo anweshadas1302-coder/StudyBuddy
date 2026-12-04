@@ -1,0 +1,16 @@
+{
+ "llama3.2-1b (Ollama)": {
+  "n": 26,
+  "embed_sim": 0.8484,
+  "embed_median": 0.8989,
+  "token_f1": 0.3027,
+  "sec_per_answer": 7.7
+ },
+ "llama3.2-3b (Ollama)": {
+  "n": 26,
+  "embed_sim": 0.8709,
+  "embed_median": 0.9046,
+  "token_f1": 0.3495,
+  "sec_per_answer": 10.7
+ }
+}
