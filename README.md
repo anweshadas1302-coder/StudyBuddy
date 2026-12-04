@@ -196,7 +196,6 @@ Through the development of StudyBuddy, the project explores practical applicatio
 
 ## Acknowledgements
 
-- **Ed Donner** – For the LLM Engineering course and project inspiration.
 - **Ollama** – For local LLM inference.
 - **Open-source AI community** – For the tools and frameworks that made this project possible.
 
