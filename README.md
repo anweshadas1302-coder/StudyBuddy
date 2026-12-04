@@ -29,6 +29,7 @@ Built as a hands-on capstone project for **Ed Donner's LLM Engineering Course**.
 
 ## Tech Stack
 
+<<<<<<< HEAD
 - **Languages:** Python
 - **LLM Providers:** Ollama, OpenAI, Anthropic Claude, Google Gemini
 - **Interface:** Gradio, CLI
@@ -202,3 +203,16 @@ Through the development of StudyBuddy, the project explores practical applicatio
 ---
 
 **StudyBuddy – Learn Smarter. Understand Deeper.**
+=======
+    python run_agents.py --n 3
+
+## Results
+Baselines on a held-out test set of 26 questions (see docs/RESULTS.md):
+
+| Model | Embedding sim | Token F1 | Sec/answer |
+|---|---|---|---|
+| llama3.2-3b (Ollama) | 0.871 | 0.349 | 10.7 |
+| llama3.2-1b (Ollama) | 0.848 | 0.303 | 7.7 |
+
+The QLoRA fine-tuning notebook is in finetune/. Its comparison against the base model is still to be added.
+>>>>>>> 51615ab (docs: update README and dependencies, mark Phases 4 and 5 done)
