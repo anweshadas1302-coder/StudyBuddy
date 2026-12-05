@@ -78,3 +78,11 @@ Optional keys go in `.env`: `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GOOGLE_API_K
 
 ## Acknowledgements
 Built while following Ed Donner's LLM Engineering course.
+
+## Screenshots
+
+![Knowledge map](docs/img/map.png)
+
+![RAG answer with sources](docs/img/rag.png)
+
+![Daily digest](docs/img/digest.png)
