@@ -11,6 +11,7 @@ from core.tts import text_to_speech
 from app.rag_tab import build_rag_tab, safe_index
 from app.agents_tab import build_agents_tab
 from app.code_tab import build_code_tab
+from app.study_tab import build_study_tabs
 
 CHAT_SYSTEM = (
     "You are StudyBuddy, a friendly study assistant. "
@@ -170,6 +171,7 @@ with gr.Blocks(title="StudyBuddy") as demo:
 
     build_agents_tab(model_dd)
     build_code_tab()
+    build_study_tabs(model_dd)
 
     build_rag_tab(model_dd)
 
