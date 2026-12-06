@@ -92,3 +92,7 @@ Built while following Ed Donner's LLM Engineering course.
 **Code helper**
 
 ![Code helper](docs/img/code.png)
+## New in this version
+- **Interactive quiz**: multiple choice with scoring and explanations (structured JSON output)
+- **Flashcards**: spaced repetition (again, good, easy) stored in `state/cards.json`
+- **Concept diagram**: Mermaid flowchart generated from any note
