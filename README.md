@@ -96,3 +96,7 @@ Built while following Ed Donner's LLM Engineering course.
 - **Interactive quiz**: multiple choice with scoring and explanations (structured JSON output)
 - **Flashcards**: spaced repetition (again, good, easy) stored in `state/cards.json`
 - **Concept diagram**: Mermaid flowchart generated from any note
+
+## Hybrid search
+RAG can combine vector search with BM25 keyword search using reciprocal rank fusion.
+Toggle it in the Ask Notes tab. Comparison in `docs/RETRIEVAL.md` (`python eval_retrieval.py`).
