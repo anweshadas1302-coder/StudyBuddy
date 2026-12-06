@@ -1,4 +1,4 @@
-﻿import gradio as gr
+import gradio as gr
 
 from core import rag
 from core.llm import parse_model
@@ -22,8 +22,9 @@ def index_notes(force):
         return f"Error: {e}"
 
 
-def rag_chat_fn(message, history, model_choice):
+def rag_chat_fn(message, history, model_choice, hybrid=False):
     provider, model = parse_model(model_choice)
+    rag.MODE = "hybrid" if hybrid else "vector"
     try:
         if rag.get_collection().count() == 0:
             rag.index_all()
@@ -46,10 +47,11 @@ def build_rag_tab(model_dd):
             index_btn = gr.Button("Index notes", variant="primary", scale=1)
         index_status = gr.Markdown()
         index_btn.click(index_notes, force_cb, index_status)
+        hybrid_cb = gr.Checkbox(label="Hybrid search (keyword + vector)", value=True)
         gr.ChatInterface(
             fn=rag_chat_fn,
             type="messages",
-            additional_inputs=[model_dd],
+            additional_inputs=[model_dd, hybrid_cb],
             examples=[["What are the key ideas in my notes?"], ["Summarize what I know about attention"]],
         )
 
