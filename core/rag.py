@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 
 import chromadb
 from chromadb.config import Settings
@@ -68,7 +68,7 @@ def index_all(force: bool = False):
     return notes, chunks
 
 
-def retrieve(query: str, k: int = 4) -> list[dict]:
+def retrieve_vector(query: str, k: int = 4) -> list[dict]:
     col = get_collection()
     total = col.count()
     if total == 0:
@@ -147,3 +147,12 @@ def rag_answer(question: str, history: list[dict], provider: str, model: str = N
         yield out
     sources = ", ".join(sorted({h["note"] for h in hits}))
     yield out + f"\n\n---\n**Sources:** {sources}\n\n*Searched for: {standalone}*"
+
+MODE = "vector"   # "vector" or "hybrid"
+
+
+def retrieve(query: str, k: int = 4) -> list[dict]:
+    if MODE == "hybrid":
+        from core.hybrid import hybrid_retrieve
+        return hybrid_retrieve(query, k)
+    return retrieve_vector(query, k)
