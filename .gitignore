@@ -9,3 +9,4 @@ state/
 digests/
 finetune/adapter/
 data/qa_raw.jsonl
+diagrams/
