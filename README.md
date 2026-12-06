@@ -1,4 +1,4 @@
-﻿# StudyBuddy
+# StudyBuddy
 
 A personal AI learning assistant that turns articles, notes and papers into study material.
 It runs fully locally on Ollama, with optional OpenAI, Claude and Gemini providers.
@@ -81,8 +81,14 @@ Built while following Ed Donner's LLM Engineering course.
 
 ## Screenshots
 
-![Knowledge map](docs/img/map.png)
+**Summarize with audio summary**
 
-![RAG answer with sources](docs/img/rag.png)
+![Summarize tab](docs/img/summarize.png)
+
+**Daily digest from the multi-agent pipeline**
 
 ![Daily digest](docs/img/digest.png)
+
+**Code helper**
+
+![Code helper](docs/img/code.png)
