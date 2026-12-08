@@ -8,6 +8,7 @@ from core.scraper import fetch_text
 from core.summarizer import summarize
 from core.tools import TOOLS, run_tool
 from core.tts import text_to_speech
+from core.pdfreader import read_pdf
 from app.rag_tab import build_rag_tab, safe_index
 from app.agents_tab import build_agents_tab
 from app.code_tab import build_code_tab
@@ -43,7 +44,11 @@ def do_summarize(url, file, text, model_choice, make_audio):
             source = fetch_text(url.strip())
             title = url.strip().rstrip("/").split("/")[-1]
         elif file:
-            source = Path(file).read_text(encoding="utf-8", errors="ignore")[:8000]
+            if str(file).lower().endswith(".pdf"):
+                source, used, total = read_pdf(file)
+                yield f"Read {used} of {total} page(s) of the PDF...", None, ""
+            else:
+                source = Path(file).read_text(encoding="utf-8", errors="ignore")[:8000]
             title = Path(file).stem
         elif text and text.strip():
             source = text.strip()[:8000]
@@ -145,7 +150,7 @@ with gr.Blocks(title="StudyBuddy") as demo:
 
     with gr.Tab("Summarize"):
         url = gr.Textbox(label="Article URL", placeholder="https://...")
-        file = gr.File(label="...or upload a .txt / .md file", file_types=[".txt", ".md"], type="filepath")
+        file = gr.File(label="...or upload a .txt, .md or .pdf file", file_types=[".txt", ".md", ".pdf"], type="filepath")
         text = gr.Textbox(label="...or paste text", lines=4)
         audio_cb = gr.Checkbox(label="Also create an audio summary", value=False)
         sum_btn = gr.Button("Summarize", variant="primary")
