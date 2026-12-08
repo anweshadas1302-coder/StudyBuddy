@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Dynamic Gradient Header via Capsule Render -->
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=38bdf8&text=StudyBuddy&height=110&fontSize=55&fontAlignY=55&desc=Local-First%20AI%20Learning%20Assistant&descAlignY=80&descSize=16" alt="StudyBuddy" />
+ <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=38bdf8&text=StudyBuddy&height=130&fontSize=55&fontAlignY=45&desc=Local-First%20AI%20Learning%20Assistant&descAlignY=85&descSize=16" alt="StudyBuddy" />
 
   <p>
     <img src="https://img.shields.io/badge/Ollama-Local_First-111827?style=flat-square&logo=ollama&logoColor=38bdf8" alt="Ollama" />
