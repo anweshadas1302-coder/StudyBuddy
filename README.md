@@ -11,7 +11,7 @@ A personal AI learning assistant that turns articles, notes and papers into stud
 
 ---
 
-> ## ✨ What it does
+> ##  What it does
 > * 📝 **Summarizes** a URL, file or pasted text into structured study notes, with optional audio
 > * 💬 **Chats** with streaming and tool calling (`search_notes`, `list_notes`, `get_quiz`)
 > * 💡 **Answers from your notes** with RAG, source citations and follow-up question rewriting
