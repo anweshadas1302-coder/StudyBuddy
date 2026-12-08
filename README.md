@@ -1,19 +1,23 @@
-# StudyBuddy
+# StudyBuddy ![v1.0](https://img.shields.io/badge/v1.0-1f6feb?style=flat-square&logo=checkmarx&logoColor=white)
 
-> A personal AI learning assistant that turns articles, notes, and papers into study material. Runs fully locally on **Ollama**, with optional **OpenAI**, **Claude**, and **Gemini** providers.  
-> *Capstone project for Ed Donner's LLM Engineering course.*
+![Ollama Local](https://img.shields.io/badge/Ollama_Local-21262d?style=for-the-badge&logo=ollama&logoColor=white)
+![OpenAI / Claude / Gemini](https://img.shields.io/badge/OpenAI_%2F_Claude_%2F_Gemini-0969da?style=for-the-badge&logo=openai&logoColor=white)
+![Capstone Project](https://img.shields.io/badge/Capstone_Project-d9534f?style=for-the-badge&logo=trophy&logoColor=white)
+![LLM Engineering](https://img.shields.io/badge/LLM_Engineering-6f42c1?style=for-the-badge&logo=probot&logoColor=white)
+
+<br>
+
+A personal AI learning assistant that turns articles, notes and papers into study material. It runs fully locally on Ollama, with optional OpenAI, Claude and Gemini providers. Built as a capstone for Ed Donner's LLM Engineering course.
 
 ---
 
-## ✨ What it does
-
-* 📝 **Summarizes** a URL, file, or pasted text into structured study notes, with optional audio
-* 💬 **Chats** with streaming and tool calling (`search_notes`, `list_notes`, `get_quiz`)
-* 💡 **Answers from your notes** with RAG, source citations, and follow-up question rewriting
-* 🗺️ **Maps your knowledge** with a t-SNE view of every indexed chunk
-* 💻 **Helps with code:** explain, find bugs, add docstrings, convert languages
-* 📰 **Sends a daily digest** from a multi-agent pipeline that scans arXiv
-
+> ## ✨ What it does
+> * 📝 **Summarizes** a URL, file or pasted text into structured study notes, with optional audio
+> * 💬 **Chats** with streaming and tool calling (`search_notes`, `list_notes`, `get_quiz`)
+> * 💡 **Answers from your notes** with RAG, source citations and follow-up question rewriting
+> * 🗺️ **Maps your knowledge** with a t-SNE view of every indexed chunk
+> * 💻 **Helps with code:** explain, find bugs, add docstrings, convert languages
+> * ✉️ **Sends a daily digest** from a multi-agent pipeline that scans arXiv
 ## Architecture
 
 ```mermaid
