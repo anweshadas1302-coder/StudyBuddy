@@ -100,3 +100,6 @@ Built while following Ed Donner's LLM Engineering course.
 ## Hybrid search
 RAG can combine vector search with BM25 keyword search using reciprocal rank fusion.
 Toggle it in the Ask Notes tab. Comparison in `docs/RETRIEVAL.md` (`python eval_retrieval.py`).
+
+## PDF input
+The Summarize tab accepts PDFs with selectable text (first ~8000 characters are used). Scanned PDFs need OCR and are not supported.
