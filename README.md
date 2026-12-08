@@ -1,16 +1,18 @@
 # StudyBuddy
 
-A personal AI learning assistant that turns articles, notes and papers into study material.
-It runs fully locally on Ollama, with optional OpenAI, Claude and Gemini providers.
-Built as a capstone for Ed Donner's LLM Engineering course.
+> A personal AI learning assistant that turns articles, notes, and papers into study material. Runs fully locally on **Ollama**, with optional **OpenAI**, **Claude**, and **Gemini** providers.  
+> *Capstone project for Ed Donner's LLM Engineering course.*
 
-## What it does
-- **Summarizes** a URL, file or pasted text into structured study notes, with optional audio
-- **Chats** with streaming and tool calling (`search_notes`, `list_notes`, `get_quiz`)
-- **Answers from your notes** with RAG, source citations and follow-up question rewriting
-- **Maps your knowledge** with a t-SNE view of every indexed chunk
-- **Helps with code**: explain, find bugs, add docstrings, convert languages
-- **Sends a daily digest** from a multi-agent pipeline that scans arXiv
+---
+
+## ✨ What it does
+
+* 📝 **Summarizes** a URL, file, or pasted text into structured study notes, with optional audio
+* 💬 **Chats** with streaming and tool calling (`search_notes`, `list_notes`, `get_quiz`)
+* 💡 **Answers from your notes** with RAG, source citations, and follow-up question rewriting
+* 🗺️ **Maps your knowledge** with a t-SNE view of every indexed chunk
+* 💻 **Helps with code:** explain, find bugs, add docstrings, convert languages
+* 📰 **Sends a daily digest** from a multi-agent pipeline that scans arXiv
 
 ## Architecture
 
