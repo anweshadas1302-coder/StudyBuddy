@@ -1,23 +1,57 @@
-# StudyBuddy ![v1.0](https://img.shields.io/badge/v1.0-1f6feb?style=flat-square&logo=checkmarx&logoColor=white)
+<div align="center">
 
-![Ollama Local](https://img.shields.io/badge/Ollama_Local-21262d?style=for-the-badge&logo=ollama&logoColor=white)
-![OpenAI / Claude / Gemini](https://img.shields.io/badge/OpenAI_%2F_Claude_%2F_Gemini-0969da?style=for-the-badge&logo=openai&logoColor=white)
-![Capstone Project](https://img.shields.io/badge/Capstone_Project-d9534f?style=for-the-badge&logo=trophy&logoColor=white)
-![LLM Engineering](https://img.shields.io/badge/LLM_Engineering-6f42c1?style=for-the-badge&logo=probot&logoColor=white)
+  <!-- Dynamic Gradient Header via Capsule Render -->
+  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=38bdf8&text=StudyBuddy&height=110&fontSize=55&fontAlignY=55&desc=Local-First%20AI%20Learning%20Assistant&descAlignY=80&descSize=16" alt="StudyBuddy" />
 
-<br>
+  <p>
+    <img src="https://img.shields.io/badge/Ollama-Local_First-111827?style=flat-square&logo=ollama&logoColor=38bdf8" alt="Ollama" />
+    <img src="https://img.shields.io/badge/Providers-OpenAI_%7C_Claude_%7C_Gemini-111827?style=flat-square&logo=openai&logoColor=a855f7" alt="Providers" />
+    <img src="https://img.shields.io/badge/Ed_Donner-LLM_Engineering_Capstone-111827?style=flat-square&logo=probot&logoColor=f43f5e" alt="Capstone" />
+  </p>
 
-A personal AI learning assistant that turns articles, notes and papers into study material. It runs fully locally on Ollama, with optional OpenAI, Claude and Gemini providers. Built as a capstone for Ed Donner's LLM Engineering course.
+  <p align="center">
+    Turns articles, notes, and papers into structured study material.<br>
+    Runs <b>100% locally on Ollama</b>, with optional cloud fallbacks for <b>OpenAI</b>, <b>Claude</b>, and <b>Gemini</b>.
+  </p>
+
+</div>
 
 ---
 
-> ##  What it does
-> * 📝 **Summarizes** a URL, file or pasted text into structured study notes, with optional audio
-> * 💬 **Chats** with streaming and tool calling (`search_notes`, `list_notes`, `get_quiz`)
-> * 💡 **Answers from your notes** with RAG, source citations and follow-up question rewriting
-> * 🗺️ **Maps your knowledge** with a t-SNE view of every indexed chunk
-> * 💻 **Helps with code:** explain, find bugs, add docstrings, convert languages
-> * ✉️ **Sends a daily digest** from a multi-agent pipeline that scans arXiv
+### ⚡ Capabilities
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📝 Smart Summarization</h4>
+      Converts any URL, file, or pasted text into structured study notes—complete with optional audio output.
+    </td>
+    <td width="50%" valign="top">
+      <h4>💬 Agentic Chat</h4>
+      Real-time streaming chat backed by tool calling (<code>search_notes</code>, <code>list_notes</code>, <code>get_quiz</code>).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💡 Cited RAG Answers</h4>
+      Queries your personal knowledge base with source citations and automatic follow-up question rewriting.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🗺️ Knowledge Mapping</h4>
+      Visualizes your entire library with an interactive <b>t-SNE</b> map of every indexed chunk.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💻 Code Companion</h4>
+      Built-in dev utilities to explain logic, hunt down bugs, generate docstrings, and translate languages.
+    </td>
+    <td width="50%" valign="top">
+      <h4>✉️ Daily arXiv Digest</h4>
+      Automated multi-agent pipeline that scans arXiv and delivers a curated daily research digest.
+    </td>
+  </tr>
+</table>
 ## Architecture
 
 ```mermaid
