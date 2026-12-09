@@ -143,3 +143,6 @@ Toggle it in the Ask Notes tab. Comparison in `docs/RETRIEVAL.md` (`python eval_
 
 ## PDF input
 The Summarize tab accepts PDFs with selectable text (first ~8000 characters are used). Scanned PDFs need OCR and are not supported.
+
+Fine-tuning result: QLoRA raised token F1 from 0.316 to 0.364 for the 1B model while embedding similarity stayed flat (0.856 vs 0.854), suggesting it mostly learned the concise answer style rather than new facts. With 26 test questions the gain is suggestive, not conclusive.
+
