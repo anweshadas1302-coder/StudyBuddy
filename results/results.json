@@ -12,5 +12,19 @@
   "embed_median": 0.9046,
   "token_f1": 0.3495,
   "sec_per_answer": 10.7
+ },
+ "llama3.2-1b base (Colab 4-bit)": {
+  "n": 26,
+  "embed_sim": 0.8562,
+  "embed_median": 0.8819,
+  "token_f1": 0.3157,
+  "sec_per_answer": null
+ },
+ "llama3.2-1b + QLoRA (ours)": {
+  "n": 26,
+  "embed_sim": 0.8543,
+  "embed_median": 0.8861,
+  "token_f1": 0.3642,
+  "sec_per_answer": null
  }
 }

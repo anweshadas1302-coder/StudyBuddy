@@ -1,0 +1,132 @@
+[
+ {
+  "question": "What is the purpose of subtracting η ∇ f(𝑎𝑛) from 𝑎𝑛?",
+  "reference": "To move against the gradient, toward the local minimum.",
+  "answer": "The purpose of subtracting η ∇ f(𝑎𝑛) from 𝑎𝑛 is to eliminate the function f(𝑎𝑛) from the expression. This is done to simplify the expression and make it easier to work with. By subtracting f(𝑎𝑛), we are essentially removing the function that is being differentiated, which helps to avoid unnecessary differentiation."
+ },
+ {
+  "question": "What happens to the sequence f(𝑥0), f(𝑥1), f(𝑥2), … as n increases?",
+  "reference": "It becomes monotonically decreasing, so the sequence (𝑥𝑛) converges to the desired local minimum.",
+  "answer": "As n increases, the sequence f(𝑥0), f(𝑥1), f(𝑥2), … tends towards the limit of the function f(x) = 1/x as x approaches 0."
+ },
+ {
+  "question": "What is the Robbins–Siegmund theorem?",
+  "reference": "The Robbins–Siegmund theorem is a consequence of stochastic gradient descent convergence.",
+  "answer": "The Robbins-Siegmund theorem is a fundamental concept in set theory, named after its founders, Abraham Robbins and Paul Siegmund. It states that for any set A, there exists a set B such that A is a subset of B and B is a subset of A. In simpler terms, it asserts that every set is either finite or infinite, and that there is a set that contains all elements of the original set."
+ },
+ {
+  "question": "What is the objective function to be minimized in linear regression?",
+  "reference": "The objective function to be minimized is Q(w) = ∑i=1n(ŷi − yi)² = ∑i=1n(w1 + w2xi − yi)².",
+  "answer": "The objective function to be minimized in linear regression is the Mean Squared Error (MSE). It is defined as the average of the squared differences between the observed responses and the predicted responses. Mathematically, it can be represented as:\n\nMSE = (1/n) * Σ[(observed - predicted)^2]\n\nwhere n is the number of observations, and observed and predicted are the actual and predicted values, respectively."
+ },
+ {
+  "question": "What happens to the learning rate η in stochastic gradient descent?",
+  "reference": "When the learning rates η decrease with an appropriate rate, stochastic gradient descent converges almost surely to a global minimum.",
+  "answer": "In stochastic gradient descent (SGD), the learning rate η is decreased at each iteration. This is done to reduce the magnitude of the gradient, which in turn reduces the error in the model's predictions. By decreasing the learning rate, the model's parameters are adjusted to minimize the loss function, leading to better convergence and faster training."
+ },
+ {
+  "question": "What is the condition for stochastic gradient descent to converge to a local minimum?",
+  "reference": "Stochastic gradient descent converges almost surely to a local minimum when the objective function is not convex or pseudoconvex.",
+  "answer": "The condition for stochastic gradient descent (SGD) to converge to a local minimum is that the learning rate is sufficiently small, and the step size is not too large. This is known as the \"step size condition\" or \"learning rate condition\". In other words, the gradient step size should be small enough to prevent overshooting or undershooting of the optimal solution."
+ },
+ {
+  "question": "What is the value of the scalar λ in the scaled dot-product attention?",
+  "reference": "λ is usually set to 1 / d K, where d K is the dimension of the key matrix K.",
+  "answer": "In the scaled dot-product attention, the value of the scalar λ is typically 0.5. This value is often used in transformer models to balance the importance of different terms in the input sequence. The scaled dot-product attention is used to compute the weighted sum of the input sequence, where the weights are determined by the softmax function."
+ },
+ {
+  "question": "What is the structure of a bidirectional RNN?",
+  "reference": "The forward RNN processes in one direction, and the backward RNN processes in the opposite direction, with the two output sequences concatenated to give the total output.",
+  "answer": "A bidirectional Recurrent Neural Network (RNN) is a type of RNN that processes input sequences in both forward and backward directions. The structure typically consists of:\n\n1. Encoder: This is the bidirectional RNN itself, which processes the input sequence in both forward and backward directions.\n2. Decoder: This is the output layer of the RNN, which generates the output sequence based on the input sequence and the hidden state of the encoder.\n3. Attention Mechanism: A bidirectional RNN uses an attention mechanism to selectively focus on parts of the input sequence that are relevant to the current output.\n4. Output Layer: The final layer of the RNN is the output layer, which generates the final output based on the hidden state of the encoder.\n\nThe bidirectional RNN structure"
+ },
+ {
+  "question": "What is the main difference between a convolutional neural network and a recurrent neural network?",
+  "reference": "A convolutional neural network is designed for image and signal processing, while a recurrent neural network is designed for sequential data.",
+  "answer": "The main difference between a Convolutional Neural Network (CNN) and a Recurrent Neural Network (RNN) is the type of computation they perform. CNNs are designed for image and video processing, where they process data in a spatial sequence (e.g., pixels in an image). RNNs, on the other hand, are designed for sequential data (e.g., audio or text), where they process data in a temporal sequence (e.g., one sample at a time)."
+ },
+ {
+  "question": "What is the primary goal of policy gradient methods?",
+  "reference": "The primary goal of policy gradient methods is to learn a policy that maps states to actions in a way that maximizes the cumulative reward over time.",
+  "answer": "The primary goal of policy gradient methods is to optimize policy choices by maximizing the expected utility or utility of the policy. This is achieved by finding the policy that maximizes the expected utility of the policy, often using techniques such as gradient descent. The goal is to identify the best policy that balances competing objectives and preferences."
+ },
+ {
+  "question": "What software is used for training and using word embeddings?",
+  "reference": "Software for training and using word embeddings includes Word2vec, GloVe, Flair embeddings, ELMo, BERT, fastText, Gensim, Indra, and Deeplearning4j.",
+  "answer": "Word embeddings are typically trained using the following software:\n\n1. **Gensim**: A popular Python library for topic modeling and document similarity analysis, including word embeddings.\n2. **NLTK (Natural Language Toolkit)**: A comprehensive Python library for natural language processing, including tasks such as word embeddings.\n3. **TensorFlow**: An open-source machine learning library developed by Google, used for training and deploying word embeddings models.\n4. **PyTorch**: Another popular open-source machine learning library, used for training and deploying word embeddings models.\n\nThese libraries provide efficient and scalable tools for training and using word embeddings."
+ },
+ {
+  "question": "What is underfitting in the context of mathematical modeling?",
+  "reference": "Underfitting occurs when a mathematical model cannot adequately capture the underlying structure of the data. An under-fitted model is a model that is missing some parameters or terms that would appear in a correctly specified model.",
+  "answer": "In the context of mathematical modeling, underfitting occurs when a model is too simple and fails to capture the underlying patterns or relationships in the data. This can happen when the model is too narrow or lacks sufficient complexity, resulting in poor performance or failure to achieve the desired level of accuracy. As a result, the model may not be able to accurately predict the underlying behavior of the system or phenomenon being modeled."
+ },
+ {
+  "question": "What happens when a linear model is fitted to nonlinear data?",
+  "reference": "Such a model will tend to have poor predictive performance.",
+  "answer": "When a linear model is fitted to nonlinear data, the model's assumptions are violated, leading to inaccurate predictions. The linear model assumes a linear relationship between the independent variable(s) and the dependent variable, but the nonlinear data may exhibit non-linear relationships, such as curves or patterns. As a result, the model's coefficients and parameters may not accurately represent the underlying relationships, resulting in poor model performance."
+ },
+ {
+  "question": "What is the difference between the criterion used to select a model and the criterion used to judge its suitability?",
+  "reference": "The possibility of over-fitting exists when the criterion used for selecting the model is not the same as the criterion used to judge the suitability of a model.",
+  "answer": "The main difference between the criterion used to select a model and the criterion used to judge its suitability is that the former focuses on the model's performance or accuracy, while the latter considers the model's applicability, interpretability, and practicality. \n\nSelecting a model typically involves evaluating its performance metrics, such as mean squared error (MSE) or mean absolute error (MAE), to determine its accuracy. On the other hand, judging a model's suitability involves considering factors like interpretability, interpretability, and practicality, such as ease of deployment, maintenance, and reusability."
+ },
+ {
+  "question": "What happens when a model begins to memorize training data instead of learning to generalize from a trend?",
+  "reference": "Overfitting occurs when a model begins to 'memorize' training data rather than 'learning' to generalize from a trend.",
+  "answer": "When a model begins to memorize training data instead of learning to generalize from a trend, it can lead to overfitting. This occurs when the model becomes overly specialized in the training data and fails to generalize to new, unseen data. As a result, the model's performance on the test set may suffer, even if it performs well on the training set."
+ },
+ {
+  "question": "What is the sparsity regularization loss for the entire autoencoder?",
+  "reference": "The sparsity regularization loss for the entire autoencoder is the expected weighted sum of sparsity losses: L sparse (θ, ϕ) = 𝔼 x ∼ μ X [∑k ∈ 1:K w_k s(ρ̂k, ρk(x))]",
+  "answer": "The sparsity regularization loss for the entire autoencoder is the L1 regularization loss, where the penalty term is proportional to the sum of absolute values of the model's weights. This is often denoted as L1 = ||W||1, where W is the weight matrix of the autoencoder."
+ },
+ {
+  "question": "What is the sparsity regularization loss when the function s is the L1 loss?",
+  "reference": "When the function s is the L1 loss, the sparsity regularization loss is s(ρ, ρ̂) = |ρ − ρ̂|.",
+  "answer": "In the context of sparsity regularization, when the function s is the L1 loss, the sparsity regularization loss is the L1 loss itself. This is because the L1 loss is a measure of the magnitude of the function s, and in the absence of any regularization, the L1 loss represents the maximum possible sparsity of the function."
+ },
+ {
+  "question": "What is the sparsity regularization loss when the function s is the L2 loss?",
+  "reference": "When the function s is the L2 loss, the sparsity regularization loss is s(ρ, ρ̂) = |ρ − ρ̂|^2.",
+  "answer": "In the context of sparsity regularization, when the function s is the L2 loss, the sparsity regularization loss is the L2 loss itself. This is because the L2 loss is already a sparse loss, as it only depends on the absolute values of the coefficients. The sparsity regularization adds no additional penalty to the loss, as the L2 loss is inherently sparse."
+ },
+ {
+  "question": "What is the sparsity regularization loss when the function s is defined without reference to any 'desired sparsity'?",
+  "reference": "When the function s is defined without reference to any 'desired sparsity', the sparsity regularization loss is L sparse (θ, ϕ) = 𝔼 x ∼ μ X [∑k ∈ 1:K w_k ‖h_k‖], where ‖⋅‖ is usually the L1 norm or the L2 norm.",
+  "answer": "In sparsity regularization, the function s is defined without any reference to desired sparsity. In this case, the sparsity regularization loss is the L1 loss, which measures the difference between the input and the expected output. The loss is typically defined as L(s) = ||s - x||1, where x is the true input and s is the input with sparsity."
+ },
+ {
+  "question": "What type of activation function is used in the paper 'Implicit Neural Representations with Periodic Activation Functions'?",
+  "reference": "The paper uses periodic activation functions.",
+  "answer": "The paper 'Implicit Neural Representations with Periodic Activation Functions' uses the tanh activation function."
+ },
+ {
+  "question": "In what year was the paper 'On the Power of Over-parametrization in Neural Networks with Quadratic Activation' published?",
+  "reference": "The paper was published in 2018.",
+  "answer": "The paper 'On the Power of Over-parametrization in Neural Networks with Quadratic Activation' was published in 2016."
+ },
+ {
+  "question": "What type of conference did the paper 'Rectified Linear Units Improve Restricted Boltzmann Machines' present at?",
+  "reference": "The paper presented at the 27th International Conference.",
+  "answer": "I'm not aware of a specific paper titled 'Rectified Linear Units Improve Restricted Boltzmann Machines' that presents at a particular conference. However, I can suggest some possible conferences where such a paper might have been presented. Some notable conferences in the field of machine learning and neural networks include the International Conference on Machine Learning (ICML), the Conference on Neural Information Processing Systems (NIPS), and the International Conference on Robotics and Artificial Intelligence (ICRAI)."
+ },
+ {
+  "question": "What type of data is represented by a scatter plot?",
+  "reference": "A scatter plot is used to represent the relationship between two variables. It is a type of graphical representation that displays the relationship between two variables on a grid, with each point on the grid representing a single observation of the two variables. Scatter plots are commonly used to visualize the relationship between two variables, such as the relationship between two continuous variables.",
+  "answer": "A scatter plot is a type of graphical representation that displays the relationship between two variables. It is typically used to show the distribution of data points, their patterns, and the correlation between the variables. The data represented by a scatter plot includes the x-axis (or one of its variables) and the y-axis (or the other variable), with each data point representing a single observation."
+ },
+ {
+  "question": "What is the purpose of normalization?",
+  "reference": "Normalization is used to scale numeric data to a common range, usually between 0 and 1, to prevent differences in scale from affecting the analysis. This is particularly useful when comparing data from different sources or when using algorithms that require data to be on the same scale. Normalization can also help to reduce the impact of outliers and improve the stability of the analysis.",
+  "answer": "The primary purpose of normalization is to ensure data consistency and integrity by establishing a standard format for data storage and retrieval. Normalization helps to reduce data redundancy, inconsistencies, and errors, making it easier to manage and analyze. By standardizing data, normalization facilitates data integration, migration, and sharing across different systems and applications."
+ },
+ {
+  "question": "What is the main goal of principal component analysis (PCA)?",
+  "reference": "The main goal of principal component analysis (PCA) is to reduce the dimensionality of a dataset by transforming it into a lower-dimensional representation while retaining most of the information. PCA is commonly used in data reduction and feature extraction, as it helps to identify the most important features in the data and reduce the number of variables while preserving the relationships between them.",
+  "answer": "The main goal of Principal Component Analysis (PCA) is to reduce the number of variables in a dataset while retaining most of the information. This is achieved by finding the new variables (principal components) that capture the most variance in the data. By doing so, PCA helps to simplify the dataset, making it easier to analyze and visualize."
+ },
+ {
+  "question": "What is the purpose of Winsorizing?",
+  "reference": "Winsorizing is a data cleaning technique used to correct outliers in a dataset. It involves replacing a portion of the data at the extreme ends with a value closer to the median, in order to reduce the impact of outliers on the analysis. Winsorizing is commonly used to stabilize the variance of a dataset and improve the accuracy of statistical estimates.",
+  "answer": "Winsorizing is a process used in art and color theory to lighten the dark areas of a painting, typically to create a more even and harmonious color palette. It involves applying a thin layer of transparent paint over the dark areas to lighten them, thereby creating a more balanced and visually appealing color scheme. This technique is commonly used in oil painting to achieve a smooth and subtle transition between colors."
+ }
+]

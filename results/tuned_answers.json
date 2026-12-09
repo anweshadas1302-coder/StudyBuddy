@@ -1,0 +1,132 @@
+[
+ {
+  "question": "What is the purpose of subtracting η ∇ f(𝑎𝑛) from 𝑎𝑛?",
+  "reference": "To move against the gradient, toward the local minimum.",
+  "answer": "Subtracting η ∇ f(𝑎𝑛) from 𝑎𝑛 is used to estimate the derivative of f(𝑎𝑛) at 𝑎𝑛."
+ },
+ {
+  "question": "What happens to the sequence f(𝑥0), f(𝑥1), f(𝑥2), … as n increases?",
+  "reference": "It becomes monotonically decreasing, so the sequence (𝑥𝑛) converges to the desired local minimum.",
+  "answer": "The sequence f(𝑥0), f(𝑥1), f(𝑥2), … approaches its limit f(𝑥∞)."
+ },
+ {
+  "question": "What is the Robbins–Siegmund theorem?",
+  "reference": "The Robbins–Siegmund theorem is a consequence of stochastic gradient descent convergence.",
+  "answer": "The Robbins–Siegmund theorem states that if a sequence of random variables is weakly dependent, then it is almost surely dependent."
+ },
+ {
+  "question": "What is the objective function to be minimized in linear regression?",
+  "reference": "The objective function to be minimized is Q(w) = ∑i=1n(ŷi − yi)² = ∑i=1n(w1 + w2xi − yi)².",
+  "answer": "The objective function to be minimized is the sum of squared errors:"
+ },
+ {
+  "question": "What happens to the learning rate η in stochastic gradient descent?",
+  "reference": "When the learning rates η decrease with an appropriate rate, stochastic gradient descent converges almost surely to a global minimum.",
+  "answer": "The learning rate η is decreased by a factor of 0.9 at each iteration."
+ },
+ {
+  "question": "What is the condition for stochastic gradient descent to converge to a local minimum?",
+  "reference": "Stochastic gradient descent converges almost surely to a local minimum when the objective function is not convex or pseudoconvex.",
+  "answer": "The condition is that the step size is sufficiently small, and the number of iterations is sufficiently large."
+ },
+ {
+  "question": "What is the value of the scalar λ in the scaled dot-product attention?",
+  "reference": "λ is usually set to 1 / d K, where d K is the dimension of the key matrix K.",
+  "answer": "The value of the scalar λ is 0."
+ },
+ {
+  "question": "What is the structure of a bidirectional RNN?",
+  "reference": "The forward RNN processes in one direction, and the backward RNN processes in the opposite direction, with the two output sequences concatenated to give the total output.",
+  "answer": "A bidirectional RNN consists of two RNNs, each with its own direction of propagation."
+ },
+ {
+  "question": "What is the main difference between a convolutional neural network and a recurrent neural network?",
+  "reference": "A convolutional neural network is designed for image and signal processing, while a recurrent neural network is designed for sequential data.",
+  "answer": "A convolutional neural network is designed for image and video processing, while a recurrent neural network is designed for sequential data processing."
+ },
+ {
+  "question": "What is the primary goal of policy gradient methods?",
+  "reference": "The primary goal of policy gradient methods is to learn a policy that maps states to actions in a way that maximizes the cumulative reward over time.",
+  "answer": "Policy gradient methods are used for reinforcement learning to approximate the optimal policy."
+ },
+ {
+  "question": "What software is used for training and using word embeddings?",
+  "reference": "Software for training and using word embeddings includes Word2vec, GloVe, Flair embeddings, ELMo, BERT, fastText, Gensim, Indra, and Deeplearning4j.",
+  "answer": "Word2Vec uses a type of neural network called a long short-term memory (LSTM) network."
+ },
+ {
+  "question": "What is underfitting in the context of mathematical modeling?",
+  "reference": "Underfitting occurs when a mathematical model cannot adequately capture the underlying structure of the data. An under-fitted model is a model that is missing some parameters or terms that would appear in a correctly specified model.",
+  "answer": "Underfitting occurs when a model is too simple and fails to capture the underlying patterns of the data."
+ },
+ {
+  "question": "What happens when a linear model is fitted to nonlinear data?",
+  "reference": "Such a model will tend to have poor predictive performance.",
+  "answer": "The linear model may not fit the nonlinear data, or it may fit but with a large number of parameters."
+ },
+ {
+  "question": "What is the difference between the criterion used to select a model and the criterion used to judge its suitability?",
+  "reference": "The possibility of over-fitting exists when the criterion used for selecting the model is not the same as the criterion used to judge the suitability of a model.",
+  "answer": "The criterion used to select a model is the criterion used to judge its suitability."
+ },
+ {
+  "question": "What happens when a model begins to memorize training data instead of learning to generalize from a trend?",
+  "reference": "Overfitting occurs when a model begins to 'memorize' training data rather than 'learning' to generalize from a trend.",
+  "answer": "This can lead to overfitting, where the model becomes too specialized to the training data and fails to generalize to new data."
+ },
+ {
+  "question": "What is the sparsity regularization loss for the entire autoencoder?",
+  "reference": "The sparsity regularization loss for the entire autoencoder is the expected weighted sum of sparsity losses: L sparse (θ, ϕ) = 𝔼 x ∼ μ X [∑k ∈ 1:K w_k s(ρ̂k, ρk(x))]",
+  "answer": "The sparsity regularization loss for the entire autoencoder is the mean squared error between the reconstructed data and the original data, multiplied by a regularization parameter λ."
+ },
+ {
+  "question": "What is the sparsity regularization loss when the function s is the L1 loss?",
+  "reference": "When the function s is the L1 loss, the sparsity regularization loss is s(ρ, ρ̂) = |ρ − ρ̂|.",
+  "answer": "The sparsity regularization loss when the function s is the L1 loss is s = λ s , where λ is a scalar."
+ },
+ {
+  "question": "What is the sparsity regularization loss when the function s is the L2 loss?",
+  "reference": "When the function s is the L2 loss, the sparsity regularization loss is s(ρ, ρ̂) = |ρ − ρ̂|^2.",
+  "answer": "The sparsity regularization loss when the function s is the L2 loss is s = λ s , where λ is a scalar."
+ },
+ {
+  "question": "What is the sparsity regularization loss when the function s is defined without reference to any 'desired sparsity'?",
+  "reference": "When the function s is defined without reference to any 'desired sparsity', the sparsity regularization loss is L sparse (θ, ϕ) = 𝔼 x ∼ μ X [∑k ∈ 1:K w_k ‖h_k‖], where ‖⋅‖ is usually the L1 norm or the L2 norm.",
+  "answer": "The sparsity regularization loss is s = λ s , where λ is a regularization parameter."
+ },
+ {
+  "question": "What type of activation function is used in the paper 'Implicit Neural Representations with Periodic Activation Functions'?",
+  "reference": "The paper uses periodic activation functions.",
+  "answer": "The paper uses periodic activation functions, such as tanh, ReLU, and sigmoid, for different layers."
+ },
+ {
+  "question": "In what year was the paper 'On the Power of Over-parametrization in Neural Networks with Quadratic Activation' published?",
+  "reference": "The paper was published in 2018.",
+  "answer": "The paper 'On the Power of Over-parametrization in Neural Networks with Quadratic Activation' was published in 2016."
+ },
+ {
+  "question": "What type of conference did the paper 'Rectified Linear Units Improve Restricted Boltzmann Machines' present at?",
+  "reference": "The paper presented at the 27th International Conference.",
+  "answer": "The paper 'Rectified Linear Units Improve Restricted Boltzmann Machines' presented at the 2011 Conference on Neural Information Processing (NIPS)."
+ },
+ {
+  "question": "What type of data is represented by a scatter plot?",
+  "reference": "A scatter plot is used to represent the relationship between two variables. It is a type of graphical representation that displays the relationship between two variables on a grid, with each point on the grid representing a single observation of the two variables. Scatter plots are commonly used to visualize the relationship between two variables, such as the relationship between two continuous variables.",
+  "answer": "A scatter plot is used to represent the relationship between two variables."
+ },
+ {
+  "question": "What is the purpose of normalization?",
+  "reference": "Normalization is used to scale numeric data to a common range, usually between 0 and 1, to prevent differences in scale from affecting the analysis. This is particularly useful when comparing data from different sources or when using algorithms that require data to be on the same scale. Normalization can also help to reduce the impact of outliers and improve the stability of the analysis.",
+  "answer": "Normalization is used to reduce the effect of large values in a dataset, making it more suitable for machine learning algorithms."
+ },
+ {
+  "question": "What is the main goal of principal component analysis (PCA)?",
+  "reference": "The main goal of principal component analysis (PCA) is to reduce the dimensionality of a dataset by transforming it into a lower-dimensional representation while retaining most of the information. PCA is commonly used in data reduction and feature extraction, as it helps to identify the most important features in the data and reduce the number of variables while preserving the relationships between them.",
+  "answer": "PCA is used for dimensionality reduction and data visualization."
+ },
+ {
+  "question": "What is the purpose of Winsorizing?",
+  "reference": "Winsorizing is a data cleaning technique used to correct outliers in a dataset. It involves replacing a portion of the data at the extreme ends with a value closer to the median, in order to reduce the impact of outliers on the analysis. Winsorizing is commonly used to stabilize the variance of a dataset and improve the accuracy of statistical estimates.",
+  "answer": "Winsorizing is used to reduce the impact of outliers on the mean and standard deviation of a dataset."
+ }
+]
